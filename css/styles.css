@@ -20,7 +20,26 @@
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Montserrat", system-ui, sans-serif;
   --font-dev: "Tiro Devanagari Hindi", serif;
-  color-scheme: light;
+  color-scheme: light !important;
+}
+
+/* Force Royal Light Mode - Disables phone dark mode */
+html, body {
+  color-scheme: light !important;
+  background-color: #fcf6eb !important;
+  color: #2d1810 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root, html, body {
+    color-scheme: light !important;
+    --bg-main: #fcf6eb !important;
+    --bg-card: #ffffff !important;
+    --text-main: #2d1810 !important;
+    --text-muted: #6b4d3e !important;
+    --border-gold: rgba(212, 163, 64, 0.45) !important;
+    --border-gold-strong: rgba(212, 163, 64, 0.85) !important;
+  }
 }
 
 html {
