@@ -1,0 +1,13 @@
+{
+  "name": "surabhi-nityanand-wedding",
+  "version": "1.0.0",
+  "description": "Royal Wedding Invitation of Dr. Surabhi & Dr. Nityanand (React + Bootstrap 5)",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
